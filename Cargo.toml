@@ -1,0 +1,10 @@
+[workspace]
+resolver = "2"
+members = [
+    "examples/01_hello_types",
+    "examples/02_ownership_borrowing",
+    "examples/03_pattern_matching_enums",
+    "examples/04_traits_generics_iterators",
+    "examples/05_concurrency_error_handling",
+]
+

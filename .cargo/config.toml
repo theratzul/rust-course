@@ -1,0 +1,4 @@
+[build]
+rustc = "bin/rustc"
+rustdoc = "bin/rustdoc"
+

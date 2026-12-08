@@ -1,0 +1,5 @@
+[package]
+name = "ex03_pattern_matching_enums"
+version = "0.1.0"
+edition = "2021"
+

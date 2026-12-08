@@ -1,0 +1,5 @@
+[package]
+name = "ex05_concurrency_error_handling"
+version = "0.1.0"
+edition = "2021"
+

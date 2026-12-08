@@ -1,0 +1,5 @@
+[package]
+name = "ex04_traits_generics_iterators"
+version = "0.1.0"
+edition = "2021"
+
